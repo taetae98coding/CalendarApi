@@ -13,7 +13,7 @@
     },
     {
         "name": "한글날",
-        "isHoliday": true,
+        "isHoliday": false,
         "start": "2000-10-09",
         "endInclusive": "2000-10-09"
     },

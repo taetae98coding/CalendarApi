@@ -30,13 +30,7 @@
             "name": "설날",
             "isHoliday": true,
             "start": "2000-02-05",
-            "endInclusive": "2000-02-05"
-        },
-        {
-            "name": "설날",
-            "isHoliday": true,
-            "start": "2000-02-07",
-            "endInclusive": "2000-02-07"
+            "endInclusive": "2000-02-06"
         },
         {
             "name": "우수",
@@ -67,6 +61,18 @@
             "isHoliday": false,
             "start": "2000-04-04",
             "endInclusive": "2000-04-04"
+        },
+        {
+            "name": "식목일",
+            "isHoliday": true,
+            "start": "2000-04-05",
+            "endInclusive": "2000-04-05"
+        },
+        {
+            "name": "국회의원 선거",
+            "isHoliday": true,
+            "start": "2000-04-13",
+            "endInclusive": "2000-04-13"
         },
         {
             "name": "곡우",
@@ -178,7 +184,7 @@
         },
         {
             "name": "한글날",
-            "isHoliday": true,
+            "isHoliday": false,
             "start": "2000-10-09",
             "endInclusive": "2000-10-09"
         },

@@ -9,6 +9,18 @@
             "endInclusive": "2000-04-04"
         },
         {
+            "name": "식목일",
+            "isHoliday": true,
+            "start": "2000-04-05",
+            "endInclusive": "2000-04-05"
+        },
+        {
+            "name": "국회의원 선거",
+            "isHoliday": true,
+            "start": "2000-04-13",
+            "endInclusive": "2000-04-13"
+        },
+        {
             "name": "곡우",
             "isHoliday": false,
             "start": "2000-04-20",
