@@ -2,7 +2,7 @@
     {
         "name": "크리스마스",
         "isHoliday": true,
-        "start": "2050-12-25",
-        "endInclusive": "2050-12-25"
+        "start": "2050-12-26",
+        "endInclusive": "2050-12-26"
     }
 ]

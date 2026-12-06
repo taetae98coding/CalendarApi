@@ -11,14 +11,8 @@
         {
             "name": "설날",
             "isHoliday": true,
-            "start": "2039-01-22",
-            "endInclusive": "2039-01-22"
-        },
-        {
-            "name": "설날",
-            "isHoliday": true,
             "start": "2039-01-24",
-            "endInclusive": "2039-01-25"
+            "endInclusive": "2039-01-26"
         },
         {
             "name": "삼일절",
@@ -35,8 +29,8 @@
         {
             "name": "부처님오신날",
             "isHoliday": true,
-            "start": "2039-05-02",
-            "endInclusive": "2039-05-02"
+            "start": "2039-05-03",
+            "endInclusive": "2039-05-03"
         },
         {
             "name": "어린이날",
@@ -77,8 +71,8 @@
         {
             "name": "추석",
             "isHoliday": true,
-            "start": "2039-10-03",
-            "endInclusive": "2039-10-04"
+            "start": "2039-10-04",
+            "endInclusive": "2039-10-05"
         },
         {
             "name": "한글날",
@@ -89,8 +83,8 @@
         {
             "name": "크리스마스",
             "isHoliday": true,
-            "start": "2039-12-25",
-            "endInclusive": "2039-12-25"
+            "start": "2039-12-26",
+            "endInclusive": "2039-12-26"
         }
     ],
     "lunar": [

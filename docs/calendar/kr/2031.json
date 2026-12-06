@@ -21,12 +21,6 @@
             "endInclusive": "2031-03-03"
         },
         {
-            "name": "부처님오신날",
-            "isHoliday": true,
-            "start": "2031-04-29",
-            "endInclusive": "2031-04-29"
-        },
-        {
             "name": "노동절",
             "isHoliday": true,
             "start": "2031-05-01",
@@ -37,6 +31,12 @@
             "isHoliday": true,
             "start": "2031-05-05",
             "endInclusive": "2031-05-05"
+        },
+        {
+            "name": "부처님오신날",
+            "isHoliday": true,
+            "start": "2031-05-28",
+            "endInclusive": "2031-05-28"
         },
         {
             "name": "현충일",

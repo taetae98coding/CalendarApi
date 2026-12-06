@@ -13,6 +13,12 @@
             "isHoliday": true,
             "start": "2031-05-05",
             "endInclusive": "2031-05-05"
+        },
+        {
+            "name": "부처님오신날",
+            "isHoliday": true,
+            "start": "2031-05-28",
+            "endInclusive": "2031-05-28"
         }
     ],
     "lunar": [

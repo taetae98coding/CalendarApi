@@ -11,14 +11,8 @@
         {
             "name": "설날",
             "isHoliday": true,
-            "start": "2039-01-22",
-            "endInclusive": "2039-01-22"
-        },
-        {
-            "name": "설날",
-            "isHoliday": true,
             "start": "2039-01-24",
-            "endInclusive": "2039-01-25"
+            "endInclusive": "2039-01-26"
         }
     ],
     "lunar": [

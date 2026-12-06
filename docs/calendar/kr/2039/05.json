@@ -11,8 +11,8 @@
         {
             "name": "부처님오신날",
             "isHoliday": true,
-            "start": "2039-05-02",
-            "endInclusive": "2039-05-02"
+            "start": "2039-05-03",
+            "endInclusive": "2039-05-03"
         },
         {
             "name": "어린이날",

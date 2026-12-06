@@ -13,6 +13,12 @@
             "isHoliday": true,
             "start": "2050-05-05",
             "endInclusive": "2050-05-05"
+        },
+        {
+            "name": "부처님오신날",
+            "isHoliday": true,
+            "start": "2050-05-30",
+            "endInclusive": "2050-05-30"
         }
     ],
     "lunar": [

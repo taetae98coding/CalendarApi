@@ -1,14 +1,7 @@
 {
     "country": "kr",
     "period": "2050-04",
-    "holidays": [
-        {
-            "name": "부처님오신날",
-            "isHoliday": true,
-            "start": "2050-04-28",
-            "endInclusive": "2050-04-28"
-        }
-    ],
+    "holidays": [],
     "lunar": [
         {
             "solar": "2050-04-01",

@@ -24,12 +24,6 @@
         "endInclusive": "2050-03-01"
     },
     {
-        "name": "부처님오신날",
-        "isHoliday": true,
-        "start": "2050-04-28",
-        "endInclusive": "2050-04-28"
-    },
-    {
         "name": "노동절",
         "isHoliday": true,
         "start": "2050-05-02",
@@ -40,6 +34,12 @@
         "isHoliday": true,
         "start": "2050-05-05",
         "endInclusive": "2050-05-05"
+    },
+    {
+        "name": "부처님오신날",
+        "isHoliday": true,
+        "start": "2050-05-30",
+        "endInclusive": "2050-05-30"
     },
     {
         "name": "현충일",
@@ -80,7 +80,7 @@
     {
         "name": "크리스마스",
         "isHoliday": true,
-        "start": "2050-12-25",
-        "endInclusive": "2050-12-25"
+        "start": "2050-12-26",
+        "endInclusive": "2050-12-26"
     }
 ]
