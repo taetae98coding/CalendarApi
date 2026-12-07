@@ -8,14 +8,8 @@
     {
         "name": "설날",
         "isHoliday": true,
-        "start": "2036-01-26",
-        "endInclusive": "2036-01-26"
-    },
-    {
-        "name": "설날",
-        "isHoliday": true,
         "start": "2036-01-28",
-        "endInclusive": "2036-01-29"
+        "endInclusive": "2036-01-30"
     },
     {
         "name": "삼일절",
@@ -30,16 +24,16 @@
         "endInclusive": "2036-05-01"
     },
     {
-        "name": "부처님오신날",
+        "name": "어린이날",
         "isHoliday": true,
         "start": "2036-05-05",
         "endInclusive": "2036-05-05"
     },
     {
-        "name": "어린이날",
+        "name": "부처님오신날",
         "isHoliday": true,
-        "start": "2036-05-05",
-        "endInclusive": "2036-05-05"
+        "start": "2036-05-06",
+        "endInclusive": "2036-05-06"
     },
     {
         "name": "현충일",
@@ -68,14 +62,14 @@
     {
         "name": "추석",
         "isHoliday": true,
-        "start": "2036-10-03",
+        "start": "2036-10-04",
         "endInclusive": "2036-10-04"
     },
     {
         "name": "추석",
         "isHoliday": true,
         "start": "2036-10-06",
-        "endInclusive": "2036-10-06"
+        "endInclusive": "2036-10-07"
     },
     {
         "name": "한글날",

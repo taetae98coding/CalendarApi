@@ -8,13 +8,7 @@
     {
         "name": "설날",
         "isHoliday": true,
-        "start": "2036-01-26",
-        "endInclusive": "2036-01-26"
-    },
-    {
-        "name": "설날",
-        "isHoliday": true,
         "start": "2036-01-28",
-        "endInclusive": "2036-01-29"
+        "endInclusive": "2036-01-30"
     }
 ]

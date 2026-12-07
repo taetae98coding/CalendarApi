@@ -30,16 +30,16 @@
         "endInclusive": "2044-05-02"
     },
     {
-        "name": "부처님오신날",
+        "name": "어린이날",
         "isHoliday": true,
         "start": "2044-05-05",
         "endInclusive": "2044-05-05"
     },
     {
-        "name": "어린이날",
+        "name": "부처님오신날",
         "isHoliday": true,
-        "start": "2044-05-05",
-        "endInclusive": "2044-05-05"
+        "start": "2044-05-06",
+        "endInclusive": "2044-05-06"
     },
     {
         "name": "현충일",
@@ -60,16 +60,16 @@
         "endInclusive": "2044-08-15"
     },
     {
-        "name": "추석",
-        "isHoliday": true,
-        "start": "2044-09-05",
-        "endInclusive": "2044-09-07"
-    },
-    {
         "name": "개천절",
         "isHoliday": true,
         "start": "2044-10-03",
         "endInclusive": "2044-10-03"
+    },
+    {
+        "name": "추석",
+        "isHoliday": true,
+        "start": "2044-10-04",
+        "endInclusive": "2044-10-06"
     },
     {
         "name": "한글날",
@@ -80,7 +80,7 @@
     {
         "name": "크리스마스",
         "isHoliday": true,
-        "start": "2044-12-25",
-        "endInclusive": "2044-12-25"
+        "start": "2044-12-26",
+        "endInclusive": "2044-12-26"
     }
 ]

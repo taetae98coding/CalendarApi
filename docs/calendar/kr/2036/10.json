@@ -11,14 +11,14 @@
         {
             "name": "추석",
             "isHoliday": true,
-            "start": "2036-10-03",
+            "start": "2036-10-04",
             "endInclusive": "2036-10-04"
         },
         {
             "name": "추석",
             "isHoliday": true,
             "start": "2036-10-06",
-            "endInclusive": "2036-10-06"
+            "endInclusive": "2036-10-07"
         },
         {
             "name": "한글날",

@@ -9,6 +9,12 @@
             "endInclusive": "2044-10-03"
         },
         {
+            "name": "추석",
+            "isHoliday": true,
+            "start": "2044-10-04",
+            "endInclusive": "2044-10-06"
+        },
+        {
             "name": "한글날",
             "isHoliday": true,
             "start": "2044-10-10",

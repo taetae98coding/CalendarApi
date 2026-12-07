@@ -1,14 +1,7 @@
 {
     "country": "kr",
     "period": "2044-09",
-    "holidays": [
-        {
-            "name": "추석",
-            "isHoliday": true,
-            "start": "2044-09-05",
-            "endInclusive": "2044-09-07"
-        }
-    ],
+    "holidays": [],
     "lunar": [
         {
             "solar": "2044-09-01",
