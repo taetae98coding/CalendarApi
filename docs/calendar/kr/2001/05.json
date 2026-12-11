@@ -15,12 +15,6 @@
             "endInclusive": "2001-05-05"
         },
         {
-            "name": "어린이날",
-            "isHoliday": true,
-            "start": "2001-05-07",
-            "endInclusive": "2001-05-07"
-        },
-        {
             "name": "소만",
             "isHoliday": false,
             "start": "2001-05-21",

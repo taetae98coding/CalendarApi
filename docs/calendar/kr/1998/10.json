@@ -11,8 +11,8 @@
         {
             "name": "추석",
             "isHoliday": true,
-            "start": "1998-10-05",
-            "endInclusive": "1998-10-07"
+            "start": "1998-10-04",
+            "endInclusive": "1998-10-06"
         },
         {
             "name": "한로",
@@ -22,7 +22,7 @@
         },
         {
             "name": "한글날",
-            "isHoliday": true,
+            "isHoliday": false,
             "start": "1998-10-09",
             "endInclusive": "1998-10-09"
         },

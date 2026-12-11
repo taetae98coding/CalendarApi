@@ -66,6 +66,12 @@
         "endInclusive": "2002-04-20"
     },
     {
+        "name": "어린이날",
+        "isHoliday": true,
+        "start": "2002-05-05",
+        "endInclusive": "2002-05-05"
+    },
+    {
         "name": "입하",
         "isHoliday": false,
         "start": "2002-05-06",
@@ -90,10 +96,22 @@
         "endInclusive": "2002-06-06"
     },
     {
+        "name": "전국 동시 지방 선거",
+        "isHoliday": true,
+        "start": "2002-06-13",
+        "endInclusive": "2002-06-13"
+    },
+    {
         "name": "하지",
         "isHoliday": false,
         "start": "2002-06-21",
         "endInclusive": "2002-06-21"
+    },
+    {
+        "name": "임시공휴일",
+        "isHoliday": true,
+        "start": "2002-07-01",
+        "endInclusive": "2002-07-01"
     },
     {
         "name": "소서",
@@ -141,7 +159,7 @@
         "name": "추석",
         "isHoliday": true,
         "start": "2002-09-20",
-        "endInclusive": "2002-09-21"
+        "endInclusive": "2002-09-22"
     },
     {
         "name": "추분",
@@ -163,7 +181,7 @@
     },
     {
         "name": "한글날",
-        "isHoliday": true,
+        "isHoliday": false,
         "start": "2002-10-09",
         "endInclusive": "2002-10-09"
     },
@@ -190,6 +208,12 @@
         "isHoliday": false,
         "start": "2002-12-07",
         "endInclusive": "2002-12-07"
+    },
+    {
+        "name": "대통령 선거",
+        "isHoliday": true,
+        "start": "2002-12-19",
+        "endInclusive": "2002-12-19"
     },
     {
         "name": "동지",

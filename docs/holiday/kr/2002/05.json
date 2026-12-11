@@ -1,5 +1,11 @@
 [
     {
+        "name": "어린이날",
+        "isHoliday": true,
+        "start": "2002-05-05",
+        "endInclusive": "2002-05-05"
+    },
+    {
         "name": "입하",
         "isHoliday": false,
         "start": "2002-05-06",

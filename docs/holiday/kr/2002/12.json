@@ -6,6 +6,12 @@
         "endInclusive": "2002-12-07"
     },
     {
+        "name": "대통령 선거",
+        "isHoliday": true,
+        "start": "2002-12-19",
+        "endInclusive": "2002-12-19"
+    },
+    {
         "name": "동지",
         "isHoliday": false,
         "start": "2002-12-22",

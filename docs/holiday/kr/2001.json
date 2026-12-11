@@ -78,12 +78,6 @@
         "endInclusive": "2001-05-05"
     },
     {
-        "name": "어린이날",
-        "isHoliday": true,
-        "start": "2001-05-07",
-        "endInclusive": "2001-05-07"
-    },
-    {
         "name": "소만",
         "isHoliday": false,
         "start": "2001-05-21",
@@ -158,8 +152,8 @@
     {
         "name": "추석",
         "isHoliday": true,
-        "start": "2001-10-01",
-        "endInclusive": "2001-10-03"
+        "start": "2001-09-30",
+        "endInclusive": "2001-10-02"
     },
     {
         "name": "개천절",
@@ -175,7 +169,7 @@
     },
     {
         "name": "한글날",
-        "isHoliday": true,
+        "isHoliday": false,
         "start": "2001-10-09",
         "endInclusive": "2001-10-09"
     },

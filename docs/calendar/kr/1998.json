@@ -6,7 +6,7 @@
             "name": "신정",
             "isHoliday": true,
             "start": "1998-01-01",
-            "endInclusive": "1998-01-01"
+            "endInclusive": "1998-01-02"
         },
         {
             "name": "소한",
@@ -93,6 +93,12 @@
             "endInclusive": "1998-05-21"
         },
         {
+            "name": "전국 동시 지방 선거",
+            "isHoliday": true,
+            "start": "1998-06-04",
+            "endInclusive": "1998-06-04"
+        },
+        {
             "name": "망종",
             "isHoliday": false,
             "start": "1998-06-06",
@@ -161,8 +167,8 @@
         {
             "name": "추석",
             "isHoliday": true,
-            "start": "1998-10-05",
-            "endInclusive": "1998-10-07"
+            "start": "1998-10-04",
+            "endInclusive": "1998-10-06"
         },
         {
             "name": "한로",
@@ -172,7 +178,7 @@
         },
         {
             "name": "한글날",
-            "isHoliday": true,
+            "isHoliday": false,
             "start": "1998-10-09",
             "endInclusive": "1998-10-09"
         },

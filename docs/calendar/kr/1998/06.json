@@ -3,6 +3,12 @@
     "period": "1998-06",
     "holidays": [
         {
+            "name": "전국 동시 지방 선거",
+            "isHoliday": true,
+            "start": "1998-06-04",
+            "endInclusive": "1998-06-04"
+        },
+        {
             "name": "망종",
             "isHoliday": false,
             "start": "1998-06-06",

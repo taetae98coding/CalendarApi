@@ -9,6 +9,12 @@
             "endInclusive": "2002-06-06"
         },
         {
+            "name": "전국 동시 지방 선거",
+            "isHoliday": true,
+            "start": "2002-06-13",
+            "endInclusive": "2002-06-13"
+        },
+        {
             "name": "하지",
             "isHoliday": false,
             "start": "2002-06-21",
